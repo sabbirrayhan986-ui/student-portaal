@@ -506,6 +506,10 @@ nav a:hover {
     height: 252px;
     background: #8fc8ff;
 }
+.bar-four {
+    height: 263px;
+    background: #b99aff;
+}
 
 .bar-wrap label {
     position: absolute;
